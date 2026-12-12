@@ -1,0 +1,1562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#065f46" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Pantry List" />
+  <title>South Indian Pantry & Grocery Tracker</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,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" />
+  <style>
+    :root {
+      --primary: #065f46;
+      --primary-dark: #064e3b;
+      --primary-light: #ecfdf5;
+      --primary-border: #a7f3d0;
+      --accent: #d97706;
+      --accent-light: #fffbeb;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --danger: #dc2626;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: calc(82px + var(--safe-bottom));
+      overscroll-behavior-y: contain;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #fff;
+      padding: calc(12px + var(--safe-top)) 16px 12px;
+      box-shadow: 0 2px 10px rgba(6, 95, 70, 0.22);
+    }
+
+    .header-row {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1.5px solid #fbbf24;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 19px;
+      flex-shrink: 0;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 11.5px;
+      color: #a7f3d0;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .btn-hdr {
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.13);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 10px;
+      border-radius: 9px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: background 0.15s, transform 0.1s;
+    }
+
+    .btn-hdr:active {
+      transform: scale(0.96);
+    }
+
+    .btn-hdr.help {
+      background: #f59e0b;
+      border-color: #fbbf24;
+      color: #1e293b;
+      font-weight: 700;
+    }
+
+    /* Main Container */
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 12px 14px 20px;
+    }
+
+    /* Search & Filter Strip */
+    .controls-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px;
+      margin-bottom: 12px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+
+    .search-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-wrap input {
+      width: 100%;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      border-radius: 10px;
+      padding: 10px 36px 10px 36px;
+      font-size: 14.5px;
+      color: var(--text);
+      outline: none;
+    }
+
+    .search-wrap input:focus {
+      border-color: var(--primary);
+      background: #fff;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 11px;
+      color: var(--muted);
+      font-size: 15px;
+      pointer-events: none;
+    }
+
+    .clear-search {
+      position: absolute;
+      right: 8px;
+      border: none;
+      background: #e2e8f0;
+      color: #475569;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      font-size: 12px;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .filter-pills {
+      display: flex;
+      gap: 6px;
+      margin-top: 9px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .filter-pills::-webkit-scrollbar { display: none; }
+
+    .pill {
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--muted);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+
+    .pill.active {
+      background: var(--primary-light);
+      color: var(--primary);
+      border-color: var(--primary-border);
+    }
+
+    /* Category Cards */
+    .category-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);
+    }
+
+    .category-header {
+      padding: 11px 14px;
+      background: #f8fafc;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .category-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .cat-count {
+      font-size: 11px;
+      font-weight: 600;
+      background: #e2e8f0;
+      color: #334155;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    .btn-cat-action {
+      border: 1px solid var(--primary-border);
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 5px 9px;
+      border-radius: 8px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    /* Item Row */
+    .item-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 14px;
+      border-bottom: 1px solid #f1f5f9;
+      cursor: pointer;
+      transition: background 0.12s;
+      user-select: none;
+    }
+
+    .item-row:last-child {
+      border-bottom: none;
+    }
+
+    .item-row:active {
+      background: #f1f5f9;
+    }
+
+    .item-row.selected-needed {
+      background: #fffbeb;
+    }
+
+    .item-row.purchased-row {
+      background: #f0fdf4;
+    }
+
+    .item-left {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .check-circle {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      border: 2px solid #cbd5e1;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 800;
+      color: #fff;
+      flex-shrink: 0;
+      transition: all 0.15s;
+    }
+
+    .item-row.selected-needed .check-circle {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .item-row.purchased-row .check-circle {
+      background: #10b981;
+      border-color: #10b981;
+    }
+
+    .item-info {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .item-name {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.25;
+    }
+
+    .item-row.purchased-row .item-name {
+      text-decoration: line-through;
+      color: #64748b;
+    }
+
+    .item-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .item-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .qty-badge {
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: #334155;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 9px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .status-tag {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .tag-needed {
+      background: #fef3c7;
+      color: #b45309;
+    }
+
+    .tag-purchased {
+      background: #d1fae5;
+      color: #065f46;
+    }
+
+    /* Shopping Mode Header Banner */
+    .shop-dashboard {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    }
+
+    .shop-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .shop-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .shop-stats {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #10b981, #059669);
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+
+    .shop-tools {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tool-chip {
+      flex: 1;
+      min-width: 130px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--text);
+      padding: 8px 10px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .tool-chip.active {
+      background: var(--primary-light);
+      border-color: var(--primary-border);
+      color: var(--primary);
+    }
+
+    .btn-finish-trip {
+      width: 100%;
+      margin-top: 12px;
+      border: none;
+      background: var(--primary);
+      color: #fff;
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 13px 16px;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 3px 10px rgba(6, 95, 70, 0.25);
+    }
+
+    .btn-finish-trip:disabled {
+      background: #cbd5e1;
+      color: #64748b;
+      box-shadow: none;
+      cursor: not-allowed;
+    }
+
+    /* Template Management */
+    .form-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+
+    .form-card h3 {
+      margin: 0 0 10px;
+      font-size: 15px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .form-grid input, .form-grid select {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 9px 10px;
+      font-size: 13.5px;
+      background: #f8fafc;
+    }
+
+    .form-grid .full {
+      grid-column: 1 / -1;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 9px;
+      padding: 10px 14px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-secondary {
+      background: #f1f5f9;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .backup-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .btn-del {
+      border: none;
+      background: #fee2e2;
+      color: #b91c1c;
+      border-radius: 7px;
+      padding: 5px 8px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Empty State */
+    .empty-box {
+      background: var(--surface);
+      border: 1px dashed #cbd5e1;
+      border-radius: 16px;
+      padding: 32px 20px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    .empty-box .emoji {
+      font-size: 38px;
+      margin-bottom: 8px;
+    }
+
+    .empty-box h3 {
+      margin: 0 0 6px;
+      color: var(--text);
+      font-size: 16px;
+    }
+
+    /* Bottom Navigation */
+    nav.bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 45;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border);
+      padding: 6px 10px calc(6px + var(--safe-bottom));
+      display: flex;
+      justify-content: space-around;
+      gap: 6px;
+    }
+
+    .nav-btn {
+      flex: 1;
+      max-width: 220px;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      border-radius: 12px;
+      padding: 6px 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .nav-btn .icon {
+      font-size: 19px;
+      line-height: 1;
+    }
+
+    .nav-btn.active {
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    .nav-badge {
+      position: absolute;
+      top: 4px;
+      right: calc(50% - 24px);
+      background: var(--accent);
+      color: #fff;
+      font-size: 10.5px;
+      font-weight: 800;
+      min-width: 18px;
+      height: 18px;
+      padding: 0 5px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Modal / Bottom Sheet */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.5);
+      z-index: 60;
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-sheet {
+      background: #fff;
+      width: 100%;
+      max-width: 540px;
+      border-radius: 20px 20px 0 0;
+      padding: 18px 18px calc(20px + var(--safe-bottom));
+      box-shadow: 0 -10px 25px rgba(0, 0, 0, 0.15);
+      animation: slideUp 0.18s ease-out;
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(30px); opacity: 0.7; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .preset-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 7px;
+      margin: 12px 0;
+    }
+
+    .preset-btn {
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      padding: 8px 4px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: calc(84px + var(--safe-bottom));
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #1e293b;
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 70;
+      max-width: 92vw;
+    }
+
+    .toast.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .toast button {
+      border: none;
+      background: #fbbf24;
+      color: #1e293b;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 4px 9px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-row">
+    <div class="brand">
+      <div class="brand-icon">🪔</div>
+      <div>
+        <h1>South Indian Pantry</h1>
+        <p id="headerSubtitle">All items available • Ready to select</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button class="btn-hdr" id="btnResetAll" title="Set everything back to Available">↺ Reset</button>
+      <button class="btn-hdr help" id="btnPhonePin">📌 Pin</button>
+    </div>
+  </div>
+</header>
+
+<main id="appMain"></main>
+
+<nav class="bottom-nav">
+  <button class="nav-btn active" data-tab="pantry" id="navPantry">
+    <span class="icon">🏠</span>
+    <span>Pantry</span>
+  </button>
+  <button class="nav-btn" data-tab="shopping" id="navShopping">
+    <span class="icon">🛒</span>
+    <span>Shopping Mode</span>
+    <span class="nav-badge" id="shopBadge" style="display:none;">0</span>
+  </button>
+  <button class="nav-btn" data-tab="template" id="navTemplate">
+    <span class="icon">📋</span>
+    <span>Template</span>
+  </button>
+</nav>
+
+<!-- Quantity Modal -->
+<div class="modal-backdrop" id="qtyModal">
+  <div class="modal-sheet">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <strong id="qtyModalTitle" style="font-size:16px;">Edit Quantity</strong>
+      <button class="btn-secondary" onclick="closeModal('qtyModal')" style="padding:5px 10px;">✕</button>
+    </div>
+    <div class="preset-grid" id="qtyPresets"></div>
+    <div style="display:flex;gap:8px;margin-top:8px;">
+      <input type="text" id="qtyCustomInput" placeholder="Custom (e.g. 3 packs, 750 g)" style="flex:1;border:1px solid var(--border);border-radius:9px;padding:10px;font-size:14px;" />
+      <button class="btn-primary" id="btnSaveQty">Save</button>
+    </div>
+  </div>
+</div>
+
+<!-- Pin to Home Screen Modal -->
+<div class="modal-backdrop" id="pinModal">
+  <div class="modal-sheet">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+      <strong style="font-size:16px;">📌 Pin Local App to Phone</strong>
+      <button class="btn-secondary" onclick="closeModal('pinModal')" style="padding:5px 10px;">✕</button>
+    </div>
+    <div style="font-size:13.5px;line-height:1.5;color:#334155;">
+      <p style="margin:0 0 10px;">This is a <strong>100% local standalone file</strong>—no internet, server, or account required.</p>
+      <p style="margin:0 0 8px;"><strong>🤖 Android (Chrome / Samsung Internet):</strong><br>
+      1. Open this downloaded <code>south-indian-pantry.html</code> file in Chrome.<br>
+      2. Tap the <strong>⋮ Menu</strong> (top-right) → <strong>Add to Home screen</strong>.<br>
+      3. It creates an icon on your Home Screen and saves all changes locally!</p>
+      <p style="margin:0;"><strong>🍎 iPhone / iPad:</strong><br>
+      Open the file in a local HTML browser app (such as <em>Koder</em>, <em>Documents by Readdle</em>, or <em>HTML Viewer</em>) so your checked items stay saved between visits.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast">
+  <span id="toastMsg"></span>
+  <button id="toastUndoBtn" style="display:none;">Undo</button>
+</div>
+
+<script>
+const DEFAULT_CATEGORIES = [
+  { id: 'rice', name: '1. Rice, Grains & Flours', icon: '🌾' },
+  { id: 'lentils', name: '2. Lentils, Pulses & Legumes', icon: '🫘' },
+  { id: 'whole_spices', name: '3. Whole Spices (Tempering)', icon: '🌶️' },
+  { id: 'ground_spices', name: '4. Ground Spices & Masalas', icon: '🥣' },
+  { id: 'oils', name: '5. Oils, Ghee & Condiments', icon: '🫙' },
+  { id: 'dairy', name: '6. Dairy, Beverages & Staples', icon: '☕' },
+  { id: 'produce', name: '7. Fresh Produce & Fruits', icon: '🥬' },
+  { id: 'toiletries', name: '8. Toiletries & Personal Care', icon: '🧴' },
+  { id: 'household', name: '9. Household & Cleaning', icon: '🧹' }
+];
+
+const DEFAULT_ITEMS = [
+  // 1. Rice, Grains & Flours
+  { id: 'r1', cat: 'rice', name: 'Daily Meals Rice', note: 'Sona Masoori / Ponni boiled or raw', qty: '5 kg' },
+  { id: 'r2', cat: 'rice', name: 'Idli / Dosa Rice', note: 'Parboiled short-grain rice', qty: '5 kg' },
+  { id: 'r3', cat: 'rice', name: 'Basmati Rice', note: 'For biryani and pulao', qty: '1 kg' },
+  { id: 'r4', cat: 'rice', name: 'Poha / Aval', note: 'Flattened rice (thick/thin)', qty: '500 g' },
+  { id: 'r5', cat: 'rice', name: 'Rava / Sooji', note: 'Semolina for upma & kesari', qty: '500 g' },
+  { id: 'r6', cat: 'rice', name: 'Vermicelli / Semiya', note: 'Roasted for upma or payasam', qty: '400 g' },
+  { id: 'r7', cat: 'rice', name: 'Sabudana / Javvarisi', note: 'Sago pearls', qty: '250 g' },
+  { id: 'r8', cat: 'rice', name: 'Atta (Whole Wheat Flour)', note: 'For chapati & roti', qty: '5 kg' },
+  { id: 'r9', cat: 'rice', name: 'Rice Flour', note: 'Idiyappam / Puttu flour', qty: '1 kg' },
+  { id: 'r10', cat: 'rice', name: 'Besan / Kadalai Maavu', note: 'Chickpea gram flour', qty: '500 g' },
+  { id: 'r11', cat: 'rice', name: 'Ragi Flour / Millets', note: 'Finger millet / Foxtail / Kodo', qty: '500 g' },
+  { id: 'r12', cat: 'rice', name: 'Maida & Cornflour', note: 'All-purpose & corn starch', qty: '500 g' },
+
+  // 2. Lentils, Pulses & Legumes
+  { id: 'l1', cat: 'lentils', name: 'Toor Dal / Thuvaram Paruppu', note: 'For sambar, rasam & daily dal', qty: '2 kg' },
+  { id: 'l2', cat: 'lentils', name: 'Urad Dal / Ulutham Paruppu', note: 'Whole skinned (batter) & split (tempering)', qty: '2 kg' },
+  { id: 'l3', cat: 'lentils', name: 'Moong Dal / Paasi Paruppu', note: 'Split yellow for pongal, kootu & payasam', qty: '1 kg' },
+  { id: 'l4', cat: 'lentils', name: 'Whole Green Gram / Pachai Payaru', note: 'Sprouts & sundal', qty: '500 g' },
+  { id: 'l5', cat: 'lentils', name: 'Chana Dal / Kadalai Paruppu', note: 'Tempering, sundal & masala vada', qty: '500 g' },
+  { id: 'l6', cat: 'lentils', name: 'Roasted Gram / Pottukadalai', note: 'Essential for coconut chutney', qty: '500 g' },
+  { id: 'l7', cat: 'lentils', name: 'Chickpeas / Kondakadalai', note: 'Black & white kabuli chana', qty: '500 g' },
+  { id: 'l8', cat: 'lentils', name: 'Rajma & Black-eyed Peas', note: 'Kidney beans & Karamani', qty: '500 g' },
+  { id: 'l9', cat: 'lentils', name: 'Peanuts / Verkadalai', note: 'Raw for chutneys & roasted for snacks', qty: '500 g' },
+
+  // 3. Whole Spices
+  { id: 'w1', cat: 'whole_spices', name: 'Mustard Seeds (Kadugu)', note: 'Daily tempering', qty: '200 g' },
+  { id: 'w2', cat: 'whole_spices', name: 'Cumin Seeds (Jeeragam)', note: 'Tempering & rasam', qty: '200 g' },
+  { id: 'w3', cat: 'whole_spices', name: 'Fenugreek Seeds (Vendhayam)', note: 'Idli batter & kuzhambu', qty: '100 g' },
+  { id: 'w4', cat: 'whole_spices', name: 'Black Peppercorns (Milagu)', note: 'Rasam, pongal & spice', qty: '100 g' },
+  { id: 'w5', cat: 'whole_spices', name: 'Dry Red Chillies', note: 'Guntur spicy & Byadagi color', qty: '250 g' },
+  { id: 'w6', cat: 'whole_spices', name: 'Coriander Seeds (Malli)', note: 'Fresh grinding & sambar', qty: '250 g' },
+  { id: 'w7', cat: 'whole_spices', name: 'Fennel Seeds (Sombu)', note: 'Kurma, gravies & digestion', qty: '100 g' },
+  { id: 'w8', cat: 'whole_spices', name: 'Green Cardamom (Elakkai)', note: 'Tea, payasam & biryani', qty: '50 g' },
+  { id: 'w9', cat: 'whole_spices', name: 'Cloves (Krambu / Lavangam)', note: 'Whole garam masala', qty: '50 g' },
+  { id: 'w10', cat: 'whole_spices', name: 'Cinnamon Sticks (Pattai)', note: 'Whole garam masala', qty: '50 g' },
+  { id: 'w11', cat: 'whole_spices', name: 'Bay Leaves (Brinji ilai)', note: 'Biryani & pulao', qty: '1 pack' },
+  { id: 'w12', cat: 'whole_spices', name: 'Star Anise & Stone Flower', note: 'Annasi poo & Kalpasi', qty: '50 g' },
+  { id: 'w13', cat: 'whole_spices', name: 'Poppy Seeds & Sesame Seeds', note: 'Kasakasa & Ellu (white/black)', qty: '100 g' },
+
+  // 4. Ground Spices & Masalas
+  { id: 'g1', cat: 'ground_spices', name: 'Turmeric Powder (Manjal thool)', note: 'Daily cooking antiseptic', qty: '200 g' },
+  { id: 'g2', cat: 'ground_spices', name: 'Red Chilli Powder', note: 'Regular spicy & Kashmiri', qty: '500 g' },
+  { id: 'g3', cat: 'ground_spices', name: 'Coriander Powder (Malli thool)', note: 'Gravies & poriyal', qty: '500 g' },
+  { id: 'g4', cat: 'ground_spices', name: 'Cumin Powder (Jeera powder)', note: 'Curries & buttermilk', qty: '100 g' },
+  { id: 'g5', cat: 'ground_spices', name: 'Asafoetida / Hing (Perungayam)', note: 'Sambar, rasam & dal', qty: '100 g' },
+  { id: 'g6', cat: 'ground_spices', name: 'Sambar Powder', note: 'South Indian blend', qty: '250 g' },
+  { id: 'g7', cat: 'ground_spices', name: 'Rasam Powder', note: 'Pepper-cumin rasam blend', qty: '200 g' },
+  { id: 'g8', cat: 'ground_spices', name: 'Kulambu Chilli Powder', note: 'Kuzhambu milagai thool', qty: '250 g' },
+  { id: 'g9', cat: 'ground_spices', name: 'Garam Masala & Biryani Masala', note: 'Aromatic spice blends', qty: '100 g' },
+  { id: 'g10', cat: 'ground_spices', name: 'Idli Podi / Milagai Podi', note: 'Gunpowder for idli/dosa', qty: '250 g' },
+
+  // 5. Oils, Ghee & Condiments
+  { id: 'o1', cat: 'oils', name: 'Gingelly / Sesame Oil (Nallennai)', note: 'Kuzhambu, pickles & idli podi', qty: '1 L' },
+  { id: 'o2', cat: 'oils', name: 'Coconut Oil (Cooking)', note: 'Cold-pressed virgin', qty: '1 L' },
+  { id: 'o3', cat: 'oils', name: 'Neutral Cooking Oil', note: 'Groundnut, sunflower or rice bran', qty: '2 L' },
+  { id: 'o4', cat: 'oils', name: 'Pure Cow Ghee (Nei)', note: 'Pongal, rice & sweets', qty: '500 ml' },
+  { id: 'o5', cat: 'oils', name: 'Tamarind (Puli)', note: 'Seedless slab or concentrate paste', qty: '500 g' },
+  { id: 'o6', cat: 'oils', name: 'Jaggery (Vellam)', note: 'Powdered or block', qty: '500 g' },
+  { id: 'o7', cat: 'oils', name: 'Crystal Rock Salt & Table Salt', note: 'Kallu uppu & iodized salt', qty: '1 kg' },
+  { id: 'o8', cat: 'oils', name: 'Pickles / Oorugai', note: 'Mango, Lime, Garlic or Gongura', qty: '1 jar' },
+  { id: 'o9', cat: 'oils', name: 'Appalam / Papad & Fryums', note: 'Urad papad & rice vadam', qty: '2 packs' },
+
+  // 6. Dairy, Beverages & Staples
+  { id: 'd1', cat: 'dairy', name: 'South Indian Filter Coffee Powder', note: 'Chicory blend & instant coffee', qty: '250 g' },
+  { id: 'd2', cat: 'dairy', name: 'Tea Powder / Tea Bags', note: 'Assam / Nilgiri tea', qty: '250 g' },
+  { id: 'd3', cat: 'dairy', name: 'Sugar', note: 'White & brown/demerara', qty: '1 kg' },
+  { id: 'd4', cat: 'dairy', name: 'Milk', note: 'Fresh / long-life', qty: '2 L' },
+  { id: 'd5', cat: 'dairy', name: 'Curd / Plain Yogurt (Thayir)', note: 'Daily meals & buttermilk', qty: '1 kg' },
+  { id: 'd6', cat: 'dairy', name: 'Paneer, Butter & Cheese', note: 'Fridge staples', qty: '1 pack' },
+  { id: 'd7', cat: 'dairy', name: 'Coconut Milk & Desiccated Coconut', note: 'Canned/tetra pack', qty: '2 cans' },
+  { id: 'd8', cat: 'dairy', name: 'Nuts & Dry Fruits', note: 'Cashews, almonds, raisins, dates', qty: '250 g' },
+  { id: 'd9', cat: 'dairy', name: 'Oats, Biscuits / Rusks & Honey', note: 'Breakfast & tea-time', qty: '1 pack' },
+
+  // 7. Fresh Produce
+  { id: 'p1', cat: 'produce', name: 'Curry Leaves, Coriander & Mint', note: 'Karuveppilai, Kothamalli, Pudina', qty: '1 bunch' },
+  { id: 'p2', cat: 'produce', name: 'Ginger, Garlic & Green Chillies', note: 'Daily aromatics', qty: '250 g' },
+  { id: 'p3', cat: 'produce', name: 'Shallots / Sambar Onions', note: 'Chinna vengayam', qty: '500 g' },
+  { id: 'p4', cat: 'produce', name: 'Red Onions', note: 'Everyday cooking', qty: '2 kg' },
+  { id: 'p5', cat: 'produce', name: 'Tomatoes', note: 'Rasam, sambar & curries', qty: '1 kg' },
+  { id: 'p6', cat: 'produce', name: 'Fresh Whole Coconuts', note: 'Or frozen grated coconut', qty: '2 pcs' },
+  { id: 'p7', cat: 'produce', name: 'Lemons / Limes', note: 'Lemon rice & juice', qty: '6 pcs' },
+  { id: 'p8', cat: 'produce', name: 'Drumsticks, Okra & Brinjal', note: 'Murungakkai, Vendakkai, Kathirikkai', qty: '500 g' },
+  { id: 'p9', cat: 'produce', name: 'Potatoes, Carrots, Beans & Beetroot', note: 'Poriyal & sambar veggies', qty: '1 kg' },
+  { id: 'p10', cat: 'produce', name: 'Gourds (Bottle / Ash / Snake / Ridge)', note: 'Sorakkai, Poosanikkai, Pudalangai', qty: '1 pc' },
+  { id: 'p11', cat: 'produce', name: 'Raw Banana, Cabbage & Cauliflower', note: 'Vazhakkai & stir-fry veggies', qty: '1 pc' },
+  { id: 'p12', cat: 'produce', name: 'Spinach / Greens (Keerai)', note: 'Palak, Araikeerai or Sirukeerai', qty: '1 bunch' },
+  { id: 'p13', cat: 'produce', name: 'Fresh Fruits', note: 'Bananas, Apples, Oranges, Pomegranate', qty: '1 kg' },
+
+  // 8. Toiletries & Personal Care
+  { id: 't1', cat: 'toiletries', name: 'Bath Soap / Body Wash & Loofah', note: 'Daily shower', qty: '2 pcs' },
+  { id: 't2', cat: 'toiletries', name: 'Shampoo & Conditioner', note: 'Hair care', qty: '1 bottle' },
+  { id: 't3', cat: 'toiletries', name: 'Hair Oil (Coconut / Herbal)', note: 'Hair nourishment', qty: '1 bottle' },
+  { id: 't4', cat: 'toiletries', name: 'Toothpaste, Toothbrushes & Tongue Cleaner', note: 'Oral hygiene', qty: '1 pack' },
+  { id: 't5', cat: 'toiletries', name: 'Mouthwash & Dental Floss', note: 'Oral care', qty: '1 bottle' },
+  { id: 't6', cat: 'toiletries', name: 'Face Wash, Moisturizer & Lip Balm', note: 'Skincare', qty: '1 pc' },
+  { id: 't7', cat: 'toiletries', name: 'Sunscreen & Deodorant / Perfume', note: 'Daily protection', qty: '1 pc' },
+  { id: 't8', cat: 'toiletries', name: 'Razors & Shaving Foam/Gel', note: 'Grooming', qty: '1 pack' },
+  { id: 't9', cat: 'toiletries', name: 'Sanitary Pads / Menstrual Hygiene', note: 'Personal care', qty: '1 pack' },
+  { id: 't10', cat: 'toiletries', name: 'Handwash, Cotton Buds & Tissues', note: 'Sink & travel essentials', qty: '1 pack' },
+
+  // 9. Household & Cleaning Supplies
+  { id: 'h1', cat: 'household', name: 'Dishwashing Liquid / Gel & Bar', note: 'Utensils & heavy pots', qty: '1 bottle' },
+  { id: 'h2', cat: 'household', name: 'Sponges, Steel Wool & Kitchen Towels', note: 'Sink scrubbers & cloths', qty: '1 pack' },
+  { id: 'h3', cat: 'household', name: 'Laundry Detergent & Fabric Softener', note: 'Washing machine care', qty: '1 pack' },
+  { id: 'h4', cat: 'household', name: 'Floor Cleaner / Disinfectant', note: 'Mopping liquid', qty: '1 bottle' },
+  { id: 'h5', cat: 'household', name: 'Toilet & Bathroom Surface Cleaner', note: 'Bathroom hygiene', qty: '1 bottle' },
+  { id: 'h6', cat: 'household', name: 'Garbage Bags (Small & Large)', note: 'Kitchen & bin liners', qty: '1 roll' },
+  { id: 'h7', cat: 'household', name: 'Kitchen Paper Towels & Toilet Paper', note: 'Paper rolls', qty: '1 pack' },
+  { id: 'h8', cat: 'household', name: 'Aluminium Foil, Cling Wrap & Zip-lock', note: 'Food storage wraps', qty: '1 roll' }
+];
+
+const STORAGE_KEY = 'si_pantry_local_v1';
+
+let state = {
+  tab: 'pantry',
+  search: '',
+  pantryFilter: 'all',
+  shopGroupByAisle: true,
+  keepAwake: false,
+  categories: JSON.parse(JSON.stringify(DEFAULT_CATEGORIES)),
+  items: DEFAULT_ITEMS.map(item => ({ ...item, needed: false, purchased: false }))
+};
+
+let undoSnapshot = null;
+let toastTimer = null;
+let editingQtyItemId = null;
+let wakeLock = null;
+
+function loadState() {
+  try {
+    const saved = window.localStorage.getItem(STORAGE_KEY);
+    if (saved) {
+      const parsed = JSON.parse(saved);
+      if (Array.isArray(parsed.items) && parsed.items.length > 0) {
+        state.items = parsed.items;
+      }
+      if (Array.isArray(parsed.categories) && parsed.categories.length > 0) {
+        state.categories = parsed.categories;
+      }
+      if (typeof parsed.shopGroupByAisle === 'boolean') {
+        state.shopGroupByAisle = parsed.shopGroupByAisle;
+      }
+    }
+  } catch (e) {
+    // Safe fallback to in-memory state if viewer blocks localStorage
+  }
+}
+
+function saveState() {
+  try {
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify({
+      items: state.items,
+      categories: state.categories,
+      shopGroupByAisle: state.shopGroupByAisle
+    }));
+  } catch (e) {
+    // Ignore storage quota / sandbox restriction
+  }
+}
+
+function showToast(msg, enableUndo = false) {
+  const toast = document.getElementById('toast');
+  const toastMsg = document.getElementById('toastMsg');
+  const undoBtn = document.getElementById('toastUndoBtn');
+  toastMsg.textContent = msg;
+  undoBtn.style.display = enableUndo ? 'inline-block' : 'none';
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => {
+    toast.classList.remove('show');
+  }, 4500);
+}
+
+document.getElementById('toastUndoBtn').addEventListener('click', () => {
+  if (undoSnapshot) {
+    state.items = undoSnapshot;
+    undoSnapshot = null;
+    saveState();
+    render();
+    showToast('Restored previous list');
+  }
+});
+
+document.getElementById('btnResetAll').addEventListener('click', () => {
+  undoSnapshot = JSON.parse(JSON.stringify(state.items));
+  state.items.forEach(item => {
+    item.needed = false;
+    item.purchased = false;
+  });
+  state.tab = 'pantry';
+  state.pantryFilter = 'all';
+  saveState();
+  render();
+  showToast('All items reset to Available', true);
+});
+
+document.getElementById('btnPhonePin').addEventListener('click', () => {
+  document.getElementById('pinModal').classList.add('open');
+});
+
+document.querySelectorAll('.nav-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    state.tab = btn.dataset.tab;
+    render();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+
+function toggleNeeded(id) {
+  const item = state.items.find(i => i.id === id);
+  if (!item) return;
+  item.needed = !item.needed;
+  if (!item.needed) item.purchased = false;
+  if (navigator.vibrate) navigator.vibrate(10);
+  saveState();
+  render();
+}
+
+function togglePurchased(id) {
+  const item = state.items.find(i => i.id === id);
+  if (!item) return;
+  item.purchased = !item.purchased;
+  if (navigator.vibrate) navigator.vibrate(18);
+  saveState();
+  render();
+}
+
+function toggleCategoryNeeded(catId, makeNeeded) {
+  state.items.forEach(item => {
+    if (item.cat === catId) {
+      item.needed = makeNeeded;
+      if (!makeNeeded) item.purchased = false;
+    }
+  });
+  saveState();
+  render();
+  showToast(makeNeeded ? 'Added category to Shopping List' : 'Cleared category from Shopping List');
+}
+
+function finishShopping() {
+  const purchasedCount = state.items.filter(i => i.needed && i.purchased).length;
+  if (purchasedCount === 0) return;
+  undoSnapshot = JSON.parse(JSON.stringify(state.items));
+  state.items.forEach(item => {
+    if (item.needed && item.purchased) {
+      item.needed = false;
+      item.purchased = false;
+    }
+  });
+  saveState();
+  render();
+  showToast(`Restocked ${purchasedCount} purchased item${purchasedCount > 1 ? 's' : ''} to Available`, true);
+}
+
+async function toggleWakeLock() {
+  if (!('wakeLock' in navigator)) {
+    showToast('Screen Wake Lock not supported on this viewer');
+    return;
+  }
+  try {
+    if (!state.keepAwake) {
+      wakeLock = await navigator.wakeLock.request('screen');
+      state.keepAwake = true;
+      wakeLock.addEventListener('release', () => {
+        state.keepAwake = false;
+        render();
+      });
+      showToast('Screen will stay awake while shopping');
+    } else {
+      if (wakeLock) await wakeLock.release();
+      wakeLock = null;
+      state.keepAwake = false;
+    }
+    render();
+  } catch (err) {
+    showToast('Could not enable screen wake lock');
+  }
+}
+
+const QTY_PRESETS = ['100 g', '200 g', '250 g', '500 g', '1 kg', '2 kg', '5 kg', '500 ml', '1 L', '2 L', '1 pack', '2 pcs'];
+
+function openQtyModal(e, id) {
+  e.stopPropagation();
+  const item = state.items.find(i => i.id === id);
+  if (!item) return;
+  editingQtyItemId = id;
+  document.getElementById('qtyModalTitle').textContent = `${item.name} — Quantity`;
+  document.getElementById('qtyCustomInput').value = item.qty || '';
+  const grid = document.getElementById('qtyPresets');
+  grid.innerHTML = QTY_PRESETS.map(p =>
+    `<button class="preset-btn" onclick="applyQty('${p}')">${p}</button>`
+  ).join('');
+  document.getElementById('qtyModal').classList.add('open');
+}
+
+function applyQty(val) {
+  const item = state.items.find(i => i.id === editingQtyItemId);
+  if (item && val.trim()) {
+    item.qty = val.trim();
+    saveState();
+    render();
+  }
+  closeModal('qtyModal');
+}
+
+document.getElementById('btnSaveQty').addEventListener('click', () => {
+  const val = document.getElementById('qtyCustomInput').value;
+  if (val.trim()) applyQty(val);
+});
+
+function closeModal(id) {
+  document.getElementById(id).classList.remove('open');
+}
+
+document.querySelectorAll('.modal-backdrop').forEach(bg => {
+  bg.addEventListener('click', (e) => {
+    if (e.target === bg) bg.classList.remove('open');
+  });
+});
+
+function addCustomItem(e) {
+  e.preventDefault();
+  const name = document.getElementById('newItemName').value.trim();
+  const note = document.getElementById('newItemNote').value.trim();
+  const cat = document.getElementById('newItemCat').value;
+  const qty = document.getElementById('newItemQty').value.trim() || '1 pack';
+  if (!name) return;
+  state.items.unshift({
+    id: 'custom_' + Date.now(),
+    cat,
+    name,
+    note: note || 'Custom household item',
+    qty,
+    needed: false,
+    purchased: false
+  });
+  saveState();
+  render();
+  showToast(`Added "${name}" to Available Pantry`);
+}
+
+function deleteItem(e, id) {
+  e.stopPropagation();
+  undoSnapshot = JSON.parse(JSON.stringify(state.items));
+  state.items = state.items.filter(i => i.id !== id);
+  saveState();
+  render();
+  showToast('Item removed from template', true);
+}
+
+function copyWhatsAppList() {
+  const needed = state.items.filter(i => i.needed);
+  if (needed.length === 0) {
+    showToast('Shopping list is empty! Select items in Pantry first.');
+    return;
+  }
+  let lines = ['🛒 *South Indian Grocery Shopping List*', ''];
+  state.categories.forEach(cat => {
+    const catItems = needed.filter(i => i.cat === cat.id);
+    if (catItems.length > 0) {
+      lines.push(`*${cat.name}*`);
+      catItems.forEach(i => {
+        const mark = i.purchased ? '✅' : '⬜';
+        lines.push(`${mark} ${i.name} (${i.qty})`);
+      });
+      lines.push('');
+    }
+  });
+  navigator.clipboard?.writeText(lines.join('\n')).then(() => {
+    showToast('Copied formatted list for WhatsApp!');
+  }).catch(() => {
+    showToast('Could not copy automatically');
+  });
+}
+
+function exportBackup() {
+  const blob = new Blob([JSON.stringify({ categories: state.categories, items: state.items }, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'south-indian-pantry-template.json';
+  a.click();
+  URL.revokeObjectURL(url);
+  showToast('Template JSON exported');
+}
+
+function importBackup(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = (e) => {
+    try {
+      const data = JSON.parse(e.target.result);
+      if (Array.isArray(data.items)) {
+        state.items = data.items;
+        if (Array.isArray(data.categories)) state.categories = data.categories;
+        saveState();
+        render();
+        showToast('Template imported successfully!');
+      } else {
+        showToast('Invalid template file');
+      }
+    } catch {
+      showToast('Could not read JSON file');
+    }
+  };
+  reader.readAsText(file);
+}
+
+function restoreFactoryTemplate() {
+  undoSnapshot = JSON.parse(JSON.stringify(state.items));
+  state.categories = JSON.parse(JSON.stringify(DEFAULT_CATEGORIES));
+  state.items = DEFAULT_ITEMS.map(item => ({ ...item, needed: false, purchased: false }));
+  saveState();
+  render();
+  showToast('Restored default 9-category template', true);
+}
+
+function escapeHtml(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function render() {
+  const neededItems = state.items.filter(i => i.needed);
+  const purchasedItems = neededItems.filter(i => i.purchased);
+  const availCount = state.items.length - neededItems.length;
+
+  const sub = document.getElementById('headerSubtitle');
+  if (neededItems.length === 0) {
+    sub.textContent = `All ${state.items.length} items Available • Tap to select`;
+  } else {
+    sub.textContent = `${neededItems.length} in Shopping List • ${purchasedItems.length} Purchased`;
+  }
+
+  document.querySelectorAll('.nav-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.tab === state.tab);
+  });
+  const badge = document.getElementById('shopBadge');
+  if (neededItems.length > 0) {
+    badge.style.display = 'flex';
+    badge.textContent = neededItems.length;
+  } else {
+    badge.style.display = 'none';
+  }
+
+  const main = document.getElementById('appMain');
+  const q = state.search.trim().toLowerCase();
+
+  if (state.tab === 'pantry') {
+    let html = `
+      <div class="controls-card">
+        <div class="search-wrap">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Search English or Tamil (e.g. Kadugu, Sambar, Rice)..." value="${escapeHtml(state.search)}" />
+          <button class="clear-search" id="btnClearSearch" style="display:${q ? 'flex' : 'none'};">✕</button>
+        </div>
+        <div class="filter-pills">
+          <button class="pill ${state.pantryFilter === 'all' ? 'active' : ''}" onclick="setPantryFilter('all')">All (${state.items.length})</button>
+          <button class="pill ${state.pantryFilter === 'available' ? 'active' : ''}" onclick="setPantryFilter('available')">Available (${availCount})</button>
+          <button class="pill ${state.pantryFilter === 'needed' ? 'active' : ''}" onclick="setPantryFilter('needed')">In Shopping List (${neededItems.length})</button>
+        </div>
+      </div>
+    `;
+
+    let totalRendered = 0;
+    state.categories.forEach(cat => {
+      const catItems = state.items.filter(item => {
+        if (item.cat !== cat.id) return false;
+        if (state.pantryFilter === 'available' && item.needed) return false;
+        if (state.pantryFilter === 'needed' && !item.needed) return false;
+        if (q && !(item.name.toLowerCase().includes(q) || (item.note || '').toLowerCase().includes(q))) return false;
+        return true;
+      });
+      if (catItems.length === 0) return;
+      totalRendered += catItems.length;
+      const allSelected = catItems.every(i => i.needed);
+
+      html += `
+        <div class="category-card">
+          <div class="category-header">
+            <div class="category-title">
+              <span>${cat.icon}</span>
+              <span>${escapeHtml(cat.name)}</span>
+              <span class="cat-count">${catItems.length}</span>
+            </div>
+            <button class="btn-cat-action" onclick="toggleCategoryNeeded('${cat.id}', ${!allSelected})">
+              ${allSelected ? 'Clear All' : '+ Select All'}
+            </button>
+          </div>
+          <div>
+            ${catItems.map(item => `
+              <div class="item-row ${item.needed ? 'selected-needed' : ''}" onclick="toggleNeeded('${item.id}')">
+                <div class="item-left">
+                  <div class="check-circle">${item.needed ? '✓' : ''}</div>
+                  <div class="item-info">
+                    <div class="item-name">${escapeHtml(item.name)}</div>
+                    <div class="item-sub">${escapeHtml(item.note)}</div>
+                  </div>
+                </div>
+                <div class="item-right">
+                  ${item.needed ? '<span class="status-tag tag-needed">To Buy</span>' : ''}
+                  <button class="qty-badge" onclick="openQtyModal(event, '${item.id}')">${escapeHtml(item.qty)}</button>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    });
+
+    if (totalRendered === 0) {
+      html += `
+        <div class="empty-box">
+          <div class="emoji">🔎</div>
+          <h3>No matching items</h3>
+          <p>Try clearing your search or switching the filter pill above.</p>
+        </div>
+      `;
+    }
+
+    main.innerHTML = html;
+    bindSearchEvents();
+
+  } else if (state.tab === 'shopping') {
+    const total = neededItems.length;
+    const done = purchasedItems.length;
+    const pct = total === 0 ? 0 : Math.round((done / total) * 100);
+
+    let html = `
+      <div class="shop-dashboard">
+        <div class="shop-top">
+          <span class="shop-title">🛒 In-Store Shopping Mode</span>
+          <span class="shop-stats">${done} of ${total} Purchased</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" style="width:${pct}%;"></div>
+        </div>
+        <div class="shop-tools">
+          <button class="tool-chip ${state.keepAwake ? 'active' : ''}" onclick="toggleWakeLock()">
+            <span>${state.keepAwake ? '☀️ Screen Awake: ON' : '🌙 Keep Screen Awake'}</span>
+          </button>
+          <button class="tool-chip" onclick="toggleGroupByAisle()">
+            <span>${state.shopGroupByAisle ? '🗂️ Grouped by Aisle' : '📃 Single Flat List'}</span>
+          </button>
+        </div>
+        <button class="btn-finish-trip" ${done === 0 ? 'disabled' : ''} onclick="finishShopping()">
+          ${done > 0 ? `✅ Finish Shopping (Restock ${done} Purchased)` : 'Tap items below as you buy them'}
+        </button>
+      </div>
+    `;
+
+    if (total === 0) {
+      html += `
+        <div class="empty-box">
+          <div class="emoji">🛍️</div>
+          <h3>Your Shopping List is Empty</h3>
+          <p>Go to the <strong>Pantry</strong> tab and tap the groceries you need to buy.</p>
+          <button class="btn-primary" style="margin-top:10px;" onclick="switchTab('pantry')">Select Items in Pantry</button>
+        </div>
+      `;
+    } else if (state.shopGroupByAisle) {
+      state.categories.forEach(cat => {
+        const catItems = neededItems.filter(i => i.cat === cat.id);
+        if (catItems.length === 0) return;
+        const sorted = [...catItems].sort((a, b) => Number(a.purchased) - Number(b.purchased));
+        html += `
+          <div class="category-card">
+            <div class="category-header">
+              <div class="category-title">
+                <span>${cat.icon}</span>
+                <span>${escapeHtml(cat.name)}</span>
+                <span class="cat-count">${catItems.filter(i => i.purchased).length}/${catItems.length}</span>
+              </div>
+            </div>
+            <div>
+              ${sorted.map(item => renderShoppingRow(item)).join('')}
+            </div>
+          </div>
+        `;
+      });
+    } else {
+      const sorted = [...neededItems].sort((a, b) => Number(a.purchased) - Number(b.purchased));
+      html += `
+        <div class="category-card">
+          <div>
+            ${sorted.map(item => renderShoppingRow(item)).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    main.innerHTML = html;
+
+  } else if (state.tab === 'template') {
+    let html = `
+      <div class="form-card">
+        <h3>➕ Add Custom Item to Master Template</h3>
+        <form class="form-grid" onsubmit="addCustomItem(event)">
+          <input type="text" id="newItemName" class="full" placeholder="Item name (e.g. Filter Coffee Decoction)" required />
+          <input type="text" id="newItemNote" placeholder="Tamil / Note (optional)" />
+          <input type="text" id="newItemQty" placeholder="Qty (e.g. 500 g)" value="1 pack" />
+          <select id="newItemCat" class="full">
+            ${state.categories.map(c => `<option value="${c.id}">${escapeHtml(c.name)}</option>`).join('')}
+          </select>
+          <button type="submit" class="btn-primary full">Add to Template</button>
+        </form>
+      </div>
+
+      <div class="form-card">
+        <h3>📤 Share & Backup Template</h3>
+        <button class="btn-primary" style="width:100%;" onclick="copyWhatsAppList()">📋 Copy Shopping List for WhatsApp</button>
+        <div class="backup-row">
+          <button class="btn-secondary" onclick="exportBackup()">⬇️ Export JSON</button>
+          <label class="btn-secondary" style="text-align:center;cursor:pointer;">
+            ⬆️ Import JSON
+            <input type="file" accept=".json" style="display:none;" onchange="importBackup(event)" />
+          </label>
+        </div>
+        <button class="btn-secondary" style="width:100%;margin-top:8px;color:#b91c1c;" onclick="restoreFactoryTemplate()">
+          🔄 Restore Original South Indian Template
+        </button>
+      </div>
+
+      <div class="controls-card">
+        <div class="search-wrap">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Filter template items to edit or delete..." value="${escapeHtml(state.search)}" />
+          <button class="clear-search" id="btnClearSearch" style="display:${q ? 'flex' : 'none'};">✕</button>
+        </div>
+      </div>
+    `;
+
+    state.categories.forEach(cat => {
+      const catItems = state.items.filter(item => {
+        if (item.cat !== cat.id) return false;
+        if (q && !(item.name.toLowerCase().includes(q) || (item.note || '').toLowerCase().includes(q))) return false;
+        return true;
+      });
+      if (catItems.length === 0) return;
+      html += `
+        <div class="category-card">
+          <div class="category-header">
+            <div class="category-title"><span>${cat.icon}</span><span>${escapeHtml(cat.name)}</span></div>
+          </div>
+          <div>
+            ${catItems.map(item => `
+              <div class="item-row" style="cursor:default;">
+                <div class="item-info">
+                  <div class="item-name">${escapeHtml(item.name)}</div>
+                  <div class="item-sub">${escapeHtml(item.note)}</div>
+                </div>
+                <div class="item-right">
+                  <button class="qty-badge" onclick="openQtyModal(event, '${item.id}')">${escapeHtml(item.qty)}</button>
+                  <button class="btn-del" onclick="deleteItem(event, '${item.id}')">Delete</button>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    });
+
+    main.innerHTML = html;
+    bindSearchEvents();
+  }
+}
+
+function renderShoppingRow(item) {
+  return `
+    <div class="item-row ${item.purchased ? 'purchased-row' : ''}" onclick="togglePurchased('${item.id}')">
+      <div class="item-left">
+        <div class="check-circle">${item.purchased ? '✓' : ''}</div>
+        <div class="item-info">
+          <div class="item-name">${escapeHtml(item.name)}</div>
+          <div class="item-sub">${escapeHtml(item.note)}</div>
+        </div>
+      </div>
+      <div class="item-right">
+        ${item.purchased ? '<span class="status-tag tag-purchased">Purchased</span>' : ''}
+        <button class="qty-badge" onclick="openQtyModal(event, '${item.id}')">${escapeHtml(item.qty)}</button>
+      </div>
+    </div>
+  `;
+}
+
+function bindSearchEvents() {
+  const inp = document.getElementById('searchInput');
+  const clr = document.getElementById('btnClearSearch');
+  if (inp) {
+    inp.addEventListener('input', (e) => {
+      state.search = e.target.value;
+      const pos = e.target.selectionStart;
+      render();
+      const nextInp = document.getElementById('searchInput');
+      if (nextInp) {
+        nextInp.focus();
+        nextInp.setSelectionRange(pos, pos);
+      }
+    });
+  }
+  if (clr) {
+    clr.addEventListener('click', () => {
+      state.search = '';
+      render();
+    });
+  }
+}
+
+function setPantryFilter(f) {
+  state.pantryFilter = f;
+  render();
+}
+
+function toggleGroupByAisle() {
+  state.shopGroupByAisle = !state.shopGroupByAisle;
+  saveState();
+  render();
+}
+
+function switchTab(t) {
+  state.tab = t;
+  render();
+}
+
+loadState();
+render();
+</script>
+</body>
+</html>
